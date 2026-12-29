@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisuals",
+  "version": "${version}",
+  "name": "PulseVisuals Lite",
+  "description": "Clean PvP & HUD visuals mod inspired by Pulse Visuals.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pulsevisuals.PulseVisualsClient"
+    ]
+  },
+  "mixins": [
+    "pulsevisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
